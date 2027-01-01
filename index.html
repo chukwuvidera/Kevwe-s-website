@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kevwe Jefia | Early-Stage Investment Specialist</title>
+<meta name="description" content="Kevwe Jefia is an Early-Stage Investment Specialist and the creator of VC101, a venture capital crash course for early-stage founders.">
+<meta property="og:title" content="Kevwe Jefia, Early-Stage Investment Specialist">
+<meta property="og:image" content="img/share.jpg"><!-- At launch: use the full address -->
+<!-- Meta pixel: paste the base code here once there is a pixel ID, and add a privacy notice with it. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317184a'/%3E%3Cpath fill='%23ffffff' transform='translate(9.13 9) scale(0.0530)' d='M0 660L0 650L21 642Q41 635 47 623Q53 611 53 592L53 69Q53 49 47 37Q41 25 21 18L0 10L0 0L249 0L249 10L227 19Q210 25 204 37Q198 49 198 70L198 593Q198 613 204.5 624Q211 635 230 642L249 650L249 660ZM369 660L369 650L382 646Q402 640 403 626Q404 612 391 594L199 321L452 63Q466 49 467.5 36Q469 23 448 16L431 10L431 0L577 0L577 10L551 18Q529 25 516 35Q503 45 486 62L307 245L542 588Q557 610 570.5 624Q584 638 609 646L623 650L623 660ZM567 868Q518 868 491.5 849Q465 830 465 798Q465 770 484.5 755Q504 740 530 740Q556 740 576 751.5Q596 763 613 791L631 822Q636 829 643.5 829Q651 829 654 820Q660 800 662.5 761.5Q665 723 665 668Q665 605 662 506Q659 217 656 72Q656 29 624 18L601 10L601 0L863 0L863 10L841 18Q823 25 816.5 36.5Q810 48 810 69L810 457Q810 555 801 619Q792 683 772 730Q747 797 690.5 832.5Q634 868 567 868Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="band"><button class="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="#main" aria-current="page">Home</a><a href="vc101.html">VC101</a><a href="#about">About Kevwe</a><a href="vc101.html#masterclass">Free masterclass</a></nav><a class="btn small" href="vc101.html">Explore VC101</a></header>
+<main id="main">
+<section class="band split about" id="about">
+  <div class="pics"><img src="img/speaking-summit.jpg" width="800" height="933" loading="lazy" alt="Kevwe speaking on a panel at the Lagos Venture Finance Summit"><img src="img/speaking-entertainment-week.jpg" width="1000" height="727" loading="lazy" alt="Kevwe answering a question on stage, microphone in hand"><img src="img/speaking-deal-room.jpg" width="1400" height="847" loading="lazy" alt="Kevwe on stage presenting “Making a Case for VC in Africa”"></div>
+  <div><h1>About Kevwe</h1><p>Kevwe leads the team at Frontier Access, an investment advisory and entrepreneur support firm working with investors, businesses and development partners to facilitate capital deployment, market access and programme implementation across emerging markets.</p><p>Her experience spans entrepreneurship, investment and venture ecosystem development across Africa, the Middle East and Europe. She has worked across investment advisory, venture building, capital mobilisation and policy development, including leading startup investments for the Lagos State Government's Venture Catalyst Fund and contributing to the communications and nationwide rollout of the Nigeria Startup Act.</p></div>
+</section>
+<section class="orgs"><h2>Certified by Globally Recognized Institutions</h2><ul class="four"><li><img src="img/london-business-school.png" alt="London Business School" width="72" height="72" loading="lazy"></li><li><img src="img/newton-venture-program.png" alt="Newton Venture Program" width="103" height="72" loading="lazy"></li><li><img src="img/dream-vc.png" alt="Dream VC" width="140" height="28" loading="lazy"></li><li><img src="img/immerse-africa-vc-academy.png" alt="Immerse Africa VC Academy" width="103" height="72" loading="lazy"></li></ul></section>
+<section class="band forest end"><h2>Ready to Get Started?</h2><p class="lead">Take the next step towards understanding venture capital and preparing your business for investment.</p><a class="btn" href="vc101.html">Explore VC101</a></section>
+</main>
+<footer class="band forest"><p>© 2027 Kevwe Jefia</p></footer>
+<script>
+{
+  // Carry ad tracking tags (utm_source and so on) between the two pages and through to Nestuge.
+  const tags = new URLSearchParams(location.search);
+  if ([...tags].length) for (const a of document.querySelectorAll('a[href^="https://nestuge.com/"],a[href^="vc101.html"],a[href^="index.html"]')) {
+    const u = new URL(a.href); tags.forEach((v, k) => u.searchParams.set(k, v)); a.href = u;
+  }
+}
+</script>
+<script>
+{
+  // Phone menu: opens on tap, closes after a choice, a tap elsewhere or Escape.
+  const b = document.querySelector('.menu'), set = o => b.setAttribute('aria-expanded', o);
+  document.addEventListener('click', e => set(b.contains(e.target) && b.getAttribute('aria-expanded') === 'false'));
+  document.addEventListener('keydown', e => e.key === 'Escape' && set(false));
+}
+</script>
+</body></html>
