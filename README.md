@@ -7,6 +7,10 @@ A two-page static website. There is no build step: upload the files as they are,
 - `style.css`: styles for both pages
 - `img/`: images
 
+## Hosting
+
+Cloudflare Pages publishes the `main` branch to https://kevwejefia.com (also https://kevwejefia.pages.dev) after every change.
+
 ## Still to add
 
 Each spot is marked with a `TO ADD` comment in the HTML. The boxes waiting for content are hidden: delete the word `hidden` in `vc101.html` to show them again.
@@ -14,5 +18,4 @@ Each spot is marked with a `TO ADD` comment in the HTML. The boxes waiting for c
 - Link for booking a 15-minute session (`vc101.html`)
 - Kevwe's welcome video (`vc101.html`)
 - Victor C.'s testimonial (`vc101.html`)
-- Full web address for the sharing image (`og:image`, both pages) once the domain is set
 - Meta pixel code and a privacy notice, if ads will use them
