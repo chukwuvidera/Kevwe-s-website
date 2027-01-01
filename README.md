@@ -13,7 +13,7 @@ Cloudflare Pages publishes the `main` branch to https://kevwejefia.com (also htt
 
 ## Still to add
 
-Each spot is marked with a `TO ADD` comment in the HTML. The boxes waiting for content are hidden: delete the word `hidden` in `vc101.html` to show them again.
+Each spot is marked with a `TO ADD` comment in the HTML. Dashed boxes on the live site show what is missing.
 
 - Link for booking a 15-minute session (`vc101.html`)
 - Kevwe's welcome video (`vc101.html`)
