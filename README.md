@@ -9,7 +9,7 @@ A two-page static website. There is no build step: upload the files as they are,
 
 ## Still to add
 
-Each spot is marked with a `TO ADD` comment in the HTML.
+Each spot is marked with a `TO ADD` comment in the HTML. The boxes waiting for content are hidden: delete the word `hidden` in `vc101.html` to show them again.
 
 - Link for booking a 15-minute session (`vc101.html`)
 - Kevwe's welcome video (`vc101.html`)
